@@ -73,7 +73,7 @@ public class JavaAssist {            //class name
                     } break;
                 case 4:
                     System.out.println("print sum of two numbers");
-                    System.out.println("enter the first Number");
+                    System.out.println("enter the first Number");4
                     int number1=scanner.nextInt();
                     System.out.println("enter the second Number");
                     int number2=scanner.nextInt();
